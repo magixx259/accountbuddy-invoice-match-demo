@@ -1,0 +1,40 @@
+[
+  {
+    "purchase_order": {
+      "id": "PO-NET",
+      "item": "SPACER",
+      "units": 10
+    },
+    "invoice": {
+      "id": "INV-NET",
+      "po": "PO-NET",
+      "item": "SPACER",
+      "units": 10
+    },
+    "delivery_order": {
+      "id": "DO-NET",
+      "po": "PO-NET",
+      "item": "SPACER",
+      "units": 10
+    }
+  },
+  {
+    "purchase_order": {
+      "id": "PO-GROSS",
+      "item": "SPACER",
+      "units": 10
+    },
+    "invoice": {
+      "id": "INV-GROSS",
+      "po": "PO-GROSS",
+      "item": "SPACER",
+      "units": 10
+    },
+    "delivery_order": {
+      "id": "DO-GROSS",
+      "po": "PO-GROSS",
+      "item": "SPACER",
+      "units": 10
+    }
+  }
+]
